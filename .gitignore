@@ -1,0 +1,16 @@
+﻿# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# Project temporary data or storage outputs
+data/*.csv
+reports/*.pdf
+reports/*.png
+.pio/
+.vscode/
